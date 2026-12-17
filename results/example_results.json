@@ -1,0 +1,37 @@
+{
+  "accuracy": 0.919,
+  "macro_f1": 0.858,
+  "per_class": {
+    "seated": {
+      "precision": 0.953,
+      "recall": 0.946,
+      "f1": 0.949,
+      "support": 2442
+    },
+    "seated_ground": {
+      "precision": 0.814,
+      "recall": 0.766,
+      "f1": 0.789,
+      "support": 154
+    },
+    "standing": {
+      "precision": 0.855,
+      "recall": 0.887,
+      "f1": 0.871,
+      "support": 690
+    },
+    "lying": {
+      "precision": 0.819,
+      "recall": 0.823,
+      "f1": 0.821,
+      "support": 198
+    }
+  },
+  "ablation_macro_f1": {
+    "Visual features only": 0.764,
+    "Pose only": 0.811,
+    "Pose + visual": 0.829,
+    "+ mirrored images": 0.842,
+    "+ occlusion augmentation": 0.858
+  }
+}
